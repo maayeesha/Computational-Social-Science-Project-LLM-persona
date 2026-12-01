@@ -1,0 +1,9 @@
+model,answers,acc_matched,acc_mismatched,invalid_pct,H1_effect_pp,H1_p_one_sided,H1_ci90_low,H1_ci90_high,H1_rules_out_3pp,H1_fixed,H1_broken,H1_decision,H2_full_vs_matched_pp,H2_p,H2_decision
+Llama 3.2 3B,free,68.2653,68.1633,4.0233,0.1388,0.4059,-0.8201,1.0977,True,25,28,NO,-0.103,0.562,NO
+Llama 3.2 3B,constrained,72.6531,71.4626,0.0,1.212,0.0103,0.3509,2.0731,True,25,11,NO,-0.5149,0.7625,NO
+Gemma 2 9B,free,72.8571,73.5374,0.8309,-0.6921,0.933,-1.4517,0.0676,True,14,18,NO,-0.309,0.6992,NO
+Gemma 2 9B,constrained,73.1633,73.2993,0.0,-0.1533,0.6131,-1.0303,0.7238,True,19,16,NO,-0.6179,0.8349,NO
+Mistral 7B,free,61.5306,62.0068,2.7551,-0.4874,0.8452,-1.2766,0.3017,True,13,20,NO,0.206,0.3816,NO
+Mistral 7B,constrained,65.9184,66.2245,0.0,-0.305,0.7806,-0.9531,0.3431,True,10,12,NO,-0.6179,0.8559,NO
+Qwen 2.5 7B,free,72.8571,71.9048,0.8746,0.9648,0.0035,0.3766,1.553,True,16,8,NO,-0.0,0.5,NO
+Qwen 2.5 7B,constrained,72.6531,71.5986,0.0,1.0572,0.0081,0.3344,1.7801,True,20,7,NO,-0.7209,0.8881,NO

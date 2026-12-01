@@ -1,0 +1,26 @@
+model,condition,accuracy,se,invalid_rate,n
+Llama 3.2 3B,full,68.163,1.465,3.061,980
+Llama 3.2 3B,length_matched,66.429,1.505,5.306,980
+Llama 3.2 3B,matched,68.265,1.46,3.265,980
+Llama 3.2 3B,mismatched,68.163,1.426,3.673,2940
+Llama 3.2 3B,none,66.837,1.496,5.51,980
+Gemma 2 9B,full,72.551,1.394,0.612,980
+Gemma 2 9B,length_matched,73.163,1.38,0.918,980
+Gemma 2 9B,matched,72.857,1.389,0.918,980
+Gemma 2 9B,mismatched,73.537,1.358,0.816,2940
+Gemma 2 9B,none,73.571,1.383,0.918,980
+Mistral 7B,full,61.735,1.59,2.245,980
+Mistral 7B,length_matched,62.449,1.576,2.449,980
+Mistral 7B,matched,61.531,1.59,2.653,980
+Mistral 7B,mismatched,62.007,1.583,2.823,2940
+Mistral 7B,none,61.633,1.582,3.469,980
+Qwen 2.5 7B,full,72.857,1.415,0.714,980
+Qwen 2.5 7B,length_matched,72.449,1.43,0.816,980
+Qwen 2.5 7B,matched,72.857,1.423,1.02,980
+Qwen 2.5 7B,mismatched,71.905,1.402,0.884,2940
+Qwen 2.5 7B,none,71.224,1.467,0.918,980
+StartLux 9B (decision),full,72.449,1.401,0.0,980
+StartLux 9B (decision),length_matched,71.327,1.415,0.0,980
+StartLux 9B (decision),matched,71.224,1.423,0.0,980
+StartLux 9B (decision),mismatched,71.361,1.408,0.0,2940
+StartLux 9B (decision),none,72.041,1.409,0.0,980

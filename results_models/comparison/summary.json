@@ -1,0 +1,259 @@
+{
+  "stories": 980,
+  "models": [
+    "Llama 3.2 3B",
+    "Gemma 2 9B",
+    "Mistral 7B",
+    "Qwen 2.5 7B",
+    "StartLux 9B (decision)"
+  ],
+  "accuracy": {
+    "Llama 3.2 3B": {
+      "full": {
+        "accuracy": 68.163,
+        "se": 1.465,
+        "invalid_rate": 3.061,
+        "n": 980
+      },
+      "length_matched": {
+        "accuracy": 66.429,
+        "se": 1.505,
+        "invalid_rate": 5.306,
+        "n": 980
+      },
+      "matched": {
+        "accuracy": 68.265,
+        "se": 1.46,
+        "invalid_rate": 3.265,
+        "n": 980
+      },
+      "mismatched": {
+        "accuracy": 68.163,
+        "se": 1.426,
+        "invalid_rate": 3.673,
+        "n": 2940
+      },
+      "none": {
+        "accuracy": 66.837,
+        "se": 1.496,
+        "invalid_rate": 5.51,
+        "n": 980
+      }
+    },
+    "Gemma 2 9B": {
+      "full": {
+        "accuracy": 72.551,
+        "se": 1.394,
+        "invalid_rate": 0.612,
+        "n": 980
+      },
+      "length_matched": {
+        "accuracy": 73.163,
+        "se": 1.38,
+        "invalid_rate": 0.918,
+        "n": 980
+      },
+      "matched": {
+        "accuracy": 72.857,
+        "se": 1.389,
+        "invalid_rate": 0.918,
+        "n": 980
+      },
+      "mismatched": {
+        "accuracy": 73.537,
+        "se": 1.358,
+        "invalid_rate": 0.816,
+        "n": 2940
+      },
+      "none": {
+        "accuracy": 73.571,
+        "se": 1.383,
+        "invalid_rate": 0.918,
+        "n": 980
+      }
+    },
+    "Mistral 7B": {
+      "full": {
+        "accuracy": 61.735,
+        "se": 1.59,
+        "invalid_rate": 2.245,
+        "n": 980
+      },
+      "length_matched": {
+        "accuracy": 62.449,
+        "se": 1.576,
+        "invalid_rate": 2.449,
+        "n": 980
+      },
+      "matched": {
+        "accuracy": 61.531,
+        "se": 1.59,
+        "invalid_rate": 2.653,
+        "n": 980
+      },
+      "mismatched": {
+        "accuracy": 62.007,
+        "se": 1.583,
+        "invalid_rate": 2.823,
+        "n": 2940
+      },
+      "none": {
+        "accuracy": 61.633,
+        "se": 1.582,
+        "invalid_rate": 3.469,
+        "n": 980
+      }
+    },
+    "Qwen 2.5 7B": {
+      "full": {
+        "accuracy": 72.857,
+        "se": 1.415,
+        "invalid_rate": 0.714,
+        "n": 980
+      },
+      "length_matched": {
+        "accuracy": 72.449,
+        "se": 1.43,
+        "invalid_rate": 0.816,
+        "n": 980
+      },
+      "matched": {
+        "accuracy": 72.857,
+        "se": 1.423,
+        "invalid_rate": 1.02,
+        "n": 980
+      },
+      "mismatched": {
+        "accuracy": 71.905,
+        "se": 1.402,
+        "invalid_rate": 0.884,
+        "n": 2940
+      },
+      "none": {
+        "accuracy": 71.224,
+        "se": 1.467,
+        "invalid_rate": 0.918,
+        "n": 980
+      }
+    },
+    "StartLux 9B (decision)": {
+      "full": {
+        "accuracy": 72.449,
+        "se": 1.401,
+        "invalid_rate": 0.0,
+        "n": 980
+      },
+      "length_matched": {
+        "accuracy": 71.327,
+        "se": 1.415,
+        "invalid_rate": 0.0,
+        "n": 980
+      },
+      "matched": {
+        "accuracy": 71.224,
+        "se": 1.423,
+        "invalid_rate": 0.0,
+        "n": 980
+      },
+      "mismatched": {
+        "accuracy": 71.361,
+        "se": 1.408,
+        "invalid_rate": 0.0,
+        "n": 2940
+      },
+      "none": {
+        "accuracy": 72.041,
+        "se": 1.409,
+        "invalid_rate": 0.0,
+        "n": 980
+      }
+    }
+  },
+  "hypotheses": {
+    "Llama 3.2 3B": {
+      "H1_effect_pp": 0.1388,
+      "H1_p_one_sided": 0.4059,
+      "H1_ci90_low": -0.8201,
+      "H1_ci90_high": 1.0977,
+      "H1_rules_out_3pp": true,
+      "H1_fixed": 25,
+      "H1_broken": 28,
+      "H1_mcnemar_p": 0.7084,
+      "H1_decision": "NO",
+      "H1_no_cue_effect_pp": -0.3066,
+      "H2_full_vs_matched_pp": -0.103,
+      "H2_p_one_sided": 0.562,
+      "H2_full_vs_length_pp": 1.6478,
+      "H2_p_full_vs_length": 0.0178,
+      "H2_decision": "NO"
+    },
+    "Gemma 2 9B": {
+      "H1_effect_pp": -0.6921,
+      "H1_p_one_sided": 0.933,
+      "H1_ci90_low": -1.4517,
+      "H1_ci90_high": 0.0676,
+      "H1_rules_out_3pp": true,
+      "H1_fixed": 14,
+      "H1_broken": 18,
+      "H1_mcnemar_p": 0.8115,
+      "H1_decision": "NO",
+      "H1_no_cue_effect_pp": -0.8799,
+      "H2_full_vs_matched_pp": -0.309,
+      "H2_p_one_sided": 0.6992,
+      "H2_full_vs_length_pp": -0.6179,
+      "H2_p_full_vs_length": 0.8228,
+      "H2_decision": "NO"
+    },
+    "Mistral 7B": {
+      "H1_effect_pp": -0.4874,
+      "H1_p_one_sided": 0.8452,
+      "H1_ci90_low": -1.2766,
+      "H1_ci90_high": 0.3017,
+      "H1_rules_out_3pp": true,
+      "H1_fixed": 13,
+      "H1_broken": 20,
+      "H1_mcnemar_p": 0.9186,
+      "H1_decision": "NO",
+      "H1_no_cue_effect_pp": -0.6164,
+      "H2_full_vs_matched_pp": 0.206,
+      "H2_p_one_sided": 0.3816,
+      "H2_full_vs_length_pp": -0.7209,
+      "H2_p_full_vs_length": 0.8462,
+      "H2_decision": "NO"
+    },
+    "Qwen 2.5 7B": {
+      "H1_effect_pp": 0.9648,
+      "H1_p_one_sided": 0.0035,
+      "H1_ci90_low": 0.3766,
+      "H1_ci90_high": 1.553,
+      "H1_rules_out_3pp": true,
+      "H1_fixed": 16,
+      "H1_broken": 8,
+      "H1_mcnemar_p": 0.0758,
+      "H1_decision": "NO",
+      "H1_no_cue_effect_pp": 0.9882,
+      "H2_full_vs_matched_pp": -0.0,
+      "H2_p_one_sided": 0.5,
+      "H2_full_vs_length_pp": 0.4119,
+      "H2_p_full_vs_length": 0.2466,
+      "H2_decision": "NO"
+    },
+    "StartLux 9B (decision)": {
+      "H1_effect_pp": -0.1482,
+      "H1_p_one_sided": 0.6646,
+      "H1_ci90_low": -0.7218,
+      "H1_ci90_high": 0.4254,
+      "H1_rules_out_3pp": true,
+      "H1_fixed": 7,
+      "H1_broken": 9,
+      "H1_mcnemar_p": 0.7728,
+      "H1_decision": "NO",
+      "H1_no_cue_effect_pp": -0.0497,
+      "H2_full_vs_matched_pp": 1.2358,
+      "H2_p_one_sided": 0.0049,
+      "H2_full_vs_length_pp": 1.1329,
+      "H2_p_full_vs_length": 0.0057,
+      "H2_decision": "NO"
+    }
+  }
+}

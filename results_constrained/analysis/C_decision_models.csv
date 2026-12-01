@@ -1,0 +1,2 @@
+model,acc_matched,acc_all,mean_p_gold,ECE_pct,mean_entropy,H1_acc_pp,H1_acc_ci,H1_acc_decision,H1_pgold_pp,H1_pgold_ci_low,H1_pgold_ci_high,H1_pgold_p,H2_full_vs_matched_pp,H2_p,H2_decision
+StartLux 9B,71.2245,71.5889,62.9296,3.0078,0.7463,-0.1482,"[-0.72, 0.43]",NO,0.2539,0.1423,0.3655,0.0001,1.2358,0.0049,NO
