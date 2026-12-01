@@ -172,7 +172,3 @@ Persona prompts change what an LLM says about people, but not how well it unders
 - Wang, A., Morgenstern, J., & Dickerson, J. P. (2025). Large language models that replace human participants can harmfully misportray and flatten identity groups. *Nature Machine Intelligence*, 7, 400–411.
 
 The full reference list is in the appendix of `Full_Project_Presentation.pdf`.
-
-## Author
-
-Maayeesha Farzana, AI & Society, Paris School of AI, Université PSL
